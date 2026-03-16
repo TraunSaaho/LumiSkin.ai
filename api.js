@@ -1,5 +1,5 @@
 
-const BACKEND_URL = "http://localhost:5001";
+const BACKEND_URL = "lumiskinaibackend-production.up.railway.app";
 
 /**
  * Health check — call this on page load to verify backend is running.
